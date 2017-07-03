@@ -9,3 +9,13 @@ examplestring='[{"metric":"test_daily_led","tags":{"factory_mart":"mart","MDS_ID
 exampledict= ast.literal_eval(examplestring)
 print exampledict
 print exampledict[0]['metric']
+
+크론탭 사용법
+https://zetawiki.com/wiki/%EB%A6%AC%EB%88%85%EC%8A%A4_%EB%B0%98%EB%B3%B5_%EC%98%88%EC%95%BD%EC%9E%91%EC%97%85_cron,_crond,_crontab
+crontab -l 크론탭리스트보기
+crontab -r 삭제(현재 사용자)
+
+사용자 권한 주기
+sudo adduser "아이디명"
+sudo vim /etc/sudoers 
+->w!로 저장하고, q!로 나가기!
